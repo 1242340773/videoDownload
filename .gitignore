@@ -1,0 +1,8 @@
+
+.venv
+build
+.idea
+logs
+venv
+__pycache__
+dist

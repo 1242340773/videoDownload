@@ -1,0 +1,8 @@
+yt-dlp>=2023.12.30
+requests>=2.31.0
+colorama>=0.4.6
+flask>=3.0.0
+flask-cors>=4.0.0
+customtkinter>=5.2.0
+Pillow>=10.0.0
+libtorrent>=2.0.9
